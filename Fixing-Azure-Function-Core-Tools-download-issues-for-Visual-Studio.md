@@ -1,7 +1,7 @@
 The purpose of this page to help you resolve the issues caused by VS not being able to download the latest version of Azure Functions Core Tools. You can resolve it in one of the three ways.
 
 1. [Force Visual Studio to download on start up.](https://github.com/Azure/azure-functions-tooling-feed/wiki/Fixing-CLI-download-issues-for-Visual-Studio#force-visual-studio-to-download-on-start-up)
-2. [Execute an Automated script.](https://github.com/Azure/azure-functions-tooling-feed/wiki/Fixing-CLI-download-issues-for-Visual-Studio#use-an-automated-script)
+2. [Execute an Automated script.](https://github.com/Azure/azure-functions-tooling-feed/wiki/Fixing-Azure-Function-Core-Tools-download-issues-for-Visual-Studio#execute-an-automated-script)
 3. [Manually downloading and extracting in place.](https://github.com/Azure/azure-functions-tooling-feed/wiki/Fixing-CLI-download-issues-for-Visual-Studio#manually-download-and-extract-all-the-artifacts)
 
 ## Force Visual Studio to download on start up.
