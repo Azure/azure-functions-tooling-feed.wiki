@@ -9,7 +9,7 @@ Steps:
 1. Make sure the latest version of Azure Functions and Web Jobs Tools version is installed.
     1. Open Visual Studio, Go to Tools -> Extension and Updates -> Updates
     2. Select "Azure Functions and Web Jobs Tools", Click update
-    <img src="https://user-images.githubusercontent.com/8119379/48643038-7f4cbd00-e993-11e8-868b-63146fb80061.png" width="350" height="250">
+    <img src="https://user-images.githubusercontent.com/8119379/48643038-7f4cbd00-e993-11e8-868b-63146fb80061.png" width="450">
 2. Close all instances of VS
 3. Open %localappdata%\AzureFunctionsTools
 4. Rename %localappdata%\AzureFunctionsTools to AzureFunctionsTools_bak
