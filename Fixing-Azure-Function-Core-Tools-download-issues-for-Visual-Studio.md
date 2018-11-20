@@ -1,7 +1,7 @@
 The purpose of this page to help you resolve the issues caused by VS not being able to download the latest version of Azure Functions Core Tools. You can resolve it in one of the three ways.
 
 1. [Force Visual Studio to download on start up.](https://github.com/Azure/azure-functions-tooling-feed/wiki/Fixing-CLI-download-issues-for-Visual-Studio#force-visual-studio-to-download-on-start-up)
-2. [Use an Automated script.](https://github.com/Azure/azure-functions-tooling-feed/wiki/Fixing-CLI-download-issues-for-Visual-Studio#use-an-automated-script)
+2. [Execute an Automated script.](https://github.com/Azure/azure-functions-tooling-feed/wiki/Fixing-CLI-download-issues-for-Visual-Studio#use-an-automated-script)
 3. [Manually downloading and extracting in place.](https://github.com/Azure/azure-functions-tooling-feed/wiki/Fixing-CLI-download-issues-for-Visual-Studio#manually-download-and-extract-all-the-artifacts)
 
 ## Force Visual Studio to download on start up.
@@ -19,7 +19,7 @@ Steps:
     <img src="https://user-images.githubusercontent.com/8119379/48642625-4c55f980-e992-11e8-8cd6-c2ddcb549b10.png" width="500">
 8. Wait for the update to complete
 
-## Use an Automated script
+## Execute an Automated script
 1. Make sure the latest version of Azure Functions and Web Jobs Tools version is installed.
     1. Open Visual Studio, Go to Tools -> Extension and Updates -> Updates
     2. Select "Azure Functions and Web Jobs Tools", Click update
