@@ -4,7 +4,7 @@ The purpose of this page to help you resolve the issues caused by VS not being a
 2. [Use an Automated script.](https://github.com/Azure/azure-functions-tooling-feed/wiki/Fixing-CLI-download-issues-for-Visual-Studio#use-an-automated-script)
 3. [Manually downloading and extracting in place.](https://github.com/Azure/azure-functions-tooling-feed/wiki/Fixing-CLI-download-issues-for-Visual-Studio#manually-download-and-extract-all-the-artifacts)
 
-### Force Visual Studio to download on start up.
+## Force Visual Studio to download on start up.
 Steps:
 1. Make sure the latest version of Azure Functions and Web Jobs Tools version is installed.
     1. Open Visual Studio, Go to Tools -> Extension and Updates -> Updates
@@ -19,7 +19,7 @@ Steps:
 ![image](https://user-images.githubusercontent.com/8119379/48642625-4c55f980-e992-11e8-8cd6-c2ddcb549b10.png)
 8.	Wait for the update to complete
 
-### Use an Automated script
+## Use an Automated script
 1. Make sure the latest version of Azure Functions and Web Jobs Tools version is installed.
     1. Open Visual Studio, Go to Tools -> Extension and Updates -> Updates
     2. Select "Azure Functions and Web Jobs Tools", Click update
@@ -32,7 +32,7 @@ Steps:
 5. Wait for the update to complete. (This should finish very quickly now).
 6. Click refresh.
 
-### Manually download and extract all the artifacts.
+## Manually download and extract all the artifacts.
 1. Make sure the latest version of Azure Functions and Web Jobs Tools version is installed.
     1. Open Visual Studio, Go to Tools -> Extension and Updates -> Updates
     2. Select "Azure Functions and Web Jobs Tools", Click update
