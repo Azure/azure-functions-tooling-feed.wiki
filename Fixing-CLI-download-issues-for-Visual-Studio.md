@@ -23,7 +23,7 @@ Steps:
 1. Make sure the latest version of Azure Functions and Web Jobs Tools version is installed.
     1. Open Visual Studio, Go to Tools -> Extension and Updates -> Updates
     2. Select "Azure Functions and Web Jobs Tools", Click update
-    ![image](https://user-images.githubusercontent.com/8119379/48643038-7f4cbd00-e993-11e8-868b-63146fb80061.png)
+    ![image](https://user-images.githubusercontent.com/8119379/48643038-7f4cbd00-e993-11e8-868b-63146fb80061.png =350x250)
 2. Close all instances of VS
 3. Download and execute this [PowerShell script].
 4. Go to File -> New -> Project -> Azure Functions -> Click OK
