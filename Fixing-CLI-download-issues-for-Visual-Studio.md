@@ -16,7 +16,7 @@ Steps:
 5. Rename %localappdata%\.templateengine to templateengine_bak
 6. Go to File -> New -> Project -> Azure Functions -> Click OK
 7. You should see the New Project dialog box 
-<img src="https://user-images.githubusercontent.com/8119379/48642625-4c55f980-e992-11e8-8cd6-c2ddcb549b10.png" width="600">
+    <img src="https://user-images.githubusercontent.com/8119379/48642625-4c55f980-e992-11e8-8cd6-c2ddcb549b10.png" width="600">
 8.	Wait for the update to complete
 
 ## Use an Automated script
@@ -28,9 +28,9 @@ Steps:
 3. Download and execute this [PowerShell script].
 4. Go to File -> New -> Project -> Azure Functions -> Click OK
 5. You should see the New Project dialog box 
-<img src="https://user-images.githubusercontent.com/8119379/48642625-4c55f980-e992-11e8-8cd6-c2ddcb549b10.png" width="600">
-5. Wait for the update to complete. (This should finish very quickly now).
-6. Click refresh.
+    <img src="https://user-images.githubusercontent.com/8119379/48642625-4c55f980-e992-11e8-8cd6-c2ddcb549b10.png" width="600">
+6. Wait for the update to complete. (This should finish very quickly now).
+7. Click refresh.
 
 ## Manually download and extract all the artifacts.
 1. Make sure the latest version of Azure Functions and Web Jobs Tools version is installed.
@@ -47,6 +47,6 @@ Steps:
     - %localappdata%\AzureFunctionsTools\Releases\{releaseVersion}\templates\ProjectTemplates.nupkg
 4. Go to File -> New -> Project -> Azure Functions -> Click OK
 5. You should see the New Project dialog box 
-![image](https://user-images.githubusercontent.com/8119379/48642625-4c55f980-e992-11e8-8cd6-c2ddcb549b10.png)
+    <img src="https://user-images.githubusercontent.com/8119379/48642625-4c55f980-e992-11e8-8cd6-c2ddcb549b10.png" width="600">
 5. Wait for the update to complete. (This should finish very quickly now).
 6. Click refresh.
