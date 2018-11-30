@@ -13,7 +13,7 @@ Steps:
 2. Close all instances of VS
 3. Open `%localappdata%\AzureFunctionsTools`
 4. Rename `%localappdata%\AzureFunctionsTools` to AzureFunctionsTools_bak
-5. Rename `%localappdata%\.templateengine` to templateengine_bak
+5. Rename `%userprofile%\.templateengine` to templateengine_bak
 6. Go to `File -> New -> Project -> Azure Functions -> Click OK`
     - You should see the New Project dialog box.   
     <img src="https://user-images.githubusercontent.com/8119379/48642625-4c55f980-e992-11e8-8cd6-c2ddcb549b10.png" width="500">
@@ -44,7 +44,7 @@ Steps:
     - `%localappdata%\AzureFunctionsTools\Releases\{releaseVersion}\cli\{extracted cli zip contents}`
     - `%localappdata%\AzureFunctionsTools\Releases\{releaseVersion}\templates\ItemTemplates.nupkg`
     - `%localappdata%\AzureFunctionsTools\Releases\{releaseVersion}\templates\ProjectTemplates.nupkg`
-6. Rename `%localappdata%\.templateengine` to templateengine_bak or Delete `%localappdata%\.templateengine` contents
+6. Rename `%userprofile%\.templateengine` to templateengine_bak or Delete `%userprofile%\.templateengine` contents
 7. Go to `File -> New -> Project -> Azure Functions -> Click OK`
     - You should see the New Project dialog box.   
     <img src="https://user-images.githubusercontent.com/8119379/48642625-4c55f980-e992-11e8-8cd6-c2ddcb549b10.png" width="500">
